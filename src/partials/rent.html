@@ -1,0 +1,364 @@
+<section
+  class="section rent-section js-rent"
+  id="rent"
+  aria-labelledby="rent-title"
+>
+  <div class="container container-wide rent-container">
+    <aside
+      class="rent-summary motion-hidden js-reveal"
+      aria-label="Your charter so far"
+    >
+      <div class="rent-photo is-active js-rent-photo" data-yacht="">
+        <picture>
+          <source
+            media="(min-width: 1280px)"
+            type="image/webp"
+            srcset="
+              ./img/rent/desktop/rent-desktop-fjord@1x.webp 1x,
+              ./img/rent/desktop/rent-desktop-fjord@2x.webp 2x
+            "
+          />
+          <source
+            media="(min-width: 768px)"
+            type="image/webp"
+            srcset="
+              ./img/rent/tablet/rent-tablet-fjord@1x.webp 1x,
+              ./img/rent/tablet/rent-tablet-fjord@2x.webp 2x
+            "
+          />
+          <source
+            type="image/webp"
+            srcset="
+              ./img/rent/mobile/rent-mobile-fjord@1x.webp 1x,
+              ./img/rent/mobile/rent-mobile-fjord@2x.webp 2x
+            "
+          />
+          <img
+            src="./img/rent/desktop/rent-desktop-fjord@1x.jpg"
+            class="rent-image"
+            alt=""
+            width="816"
+            height="720"
+            loading="lazy"
+          />
+        </picture>
+      </div>
+      <div class="rent-photo js-rent-photo" data-yacht="arrow">
+        <img
+          class="rent-image"
+          src="./img/yachts/yachts-arrow@2x.webp"
+          alt=""
+          width="1000"
+          height="720"
+          loading="lazy"
+        />
+      </div>
+      <div class="rent-photo js-rent-photo" data-yacht="benetti">
+        <img
+          class="rent-image"
+          src="./img/yachts/yachts-benetti@2x.webp"
+          alt=""
+          width="1000"
+          height="720"
+          loading="lazy"
+        />
+      </div>
+      <div class="rent-photo js-rent-photo" data-yacht="belle-anna">
+        <img
+          class="rent-image"
+          src="./img/yachts/yachts-belle-anna@2x.webp"
+          alt=""
+          width="1000"
+          height="720"
+          loading="lazy"
+        />
+      </div>
+      <div class="rent-card">
+        <p class="rent-card-name js-trip-yacht" data-empty="Your charter">
+          Your charter
+        </p>
+        <dl class="rent-card-list">
+          <div class="rent-card-row">
+            <dt>Dates</dt>
+            <dd class="js-trip-dates" data-empty="Not set yet">Not set yet</dd>
+          </div>
+          <div class="rent-card-row">
+            <dt>Time on board</dt>
+            <dd class="js-trip-stay">Not set yet</dd>
+          </div>
+          <div class="rent-card-row">
+            <dt>Guests</dt>
+            <dd class="js-trip-guests">2</dd>
+          </div>
+        </dl>
+      </div>
+    </aside>
+
+    <div class="rent-content js-rent-content" id="rent-content">
+      <h2
+        class="rent-title motion-hidden js-split-text js-rent-title"
+        id="rent-title"
+      >
+        Rent a yacht now
+      </h2>
+
+      <!-- data-endpoint: URL that receives requests (JSON, POST). Empty = preview mode, nothing is sent. -->
+      <form
+        class="rent-form motion-hidden-children js-rent-form js-reveal-group"
+        data-endpoint=""
+        novalidate
+      >
+        <fieldset class="rent-fieldset">
+          <legend class="rent-legend">Yacht</legend>
+          <div class="rent-options">
+            <label class="rent-option">
+              <input
+                class="rent-option-input js-yacht-radio"
+                type="radio"
+                name="yacht"
+                value=""
+                checked
+              />
+              <span class="rent-option-box">
+                <span class="rent-option-text"
+                  ><strong class="rent-option-name">Help me choose</strong>We
+                  suggest a yacht</span
+                >
+              </span>
+            </label>
+            <label class="rent-option">
+              <input
+                class="rent-option-input js-yacht-radio"
+                type="radio"
+                name="yacht"
+                value="arrow"
+              />
+              <span class="rent-option-box">
+                <picture>
+                  <source
+                    type="image/webp"
+                    srcset="
+                      ./img/yachts/yachts-arrow@1x.webp 1x,
+                      ./img/yachts/yachts-arrow@2x.webp 2x
+                    "
+                  />
+                  <img
+                    src="./img/yachts/yachts-arrow@1x.jpg"
+                    class="rent-option-image"
+                    alt=""
+                    width="500"
+                    height="360"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="rent-option-text"
+                  ><strong class="rent-option-name">Arrow</strong>Up to 11
+                  guests</span
+                >
+              </span>
+            </label>
+            <label class="rent-option">
+              <input
+                class="rent-option-input js-yacht-radio"
+                type="radio"
+                name="yacht"
+                value="benetti"
+              />
+              <span class="rent-option-box">
+                <picture>
+                  <source
+                    type="image/webp"
+                    srcset="
+                      ./img/yachts/yachts-benetti@1x.webp 1x,
+                      ./img/yachts/yachts-benetti@2x.webp 2x
+                    "
+                  />
+                  <img
+                    src="./img/yachts/yachts-benetti@1x.jpg"
+                    class="rent-option-image"
+                    alt=""
+                    width="500"
+                    height="360"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="rent-option-text"
+                  ><strong class="rent-option-name">Benetti Oasis 40M</strong>Up
+                  to 10 guests</span
+                >
+              </span>
+            </label>
+            <label class="rent-option">
+              <input
+                class="rent-option-input js-yacht-radio"
+                type="radio"
+                name="yacht"
+                value="belle-anna"
+              />
+              <span class="rent-option-box">
+                <picture>
+                  <source
+                    type="image/webp"
+                    srcset="
+                      ./img/yachts/yachts-belle-anna@1x.webp 1x,
+                      ./img/yachts/yachts-belle-anna@2x.webp 2x
+                    "
+                  />
+                  <img
+                    src="./img/yachts/yachts-belle-anna@1x.jpg"
+                    class="rent-option-image"
+                    alt=""
+                    width="500"
+                    height="360"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="rent-option-text"
+                  ><strong class="rent-option-name">Belle Anna</strong>Up to 12
+                  guests</span
+                >
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="rent-row">
+          <button
+            class="rent-control rent-control-dates js-open-calendar"
+            type="button"
+            aria-haspopup="dialog"
+          >
+            <span class="rent-control-label">Dates</span>
+            <span
+              class="rent-control-value js-trip-dates"
+              data-empty="Add dates"
+              >Add dates</span
+            >
+          </button>
+          <div
+            class="rent-control rent-control-guests"
+            role="group"
+            aria-label="Guests"
+          >
+            <span aria-hidden="true">Guests</span>
+            <span class="stepper">
+              <button
+                class="stepper-button js-guests-button"
+                type="button"
+                data-step="-1"
+                aria-label="Fewer guests"
+              >
+                <svg aria-hidden="true">
+                  <use href="./img/icons.svg#icon-minus"></use>
+                </svg>
+              </button>
+              <output class="stepper-value js-trip-guests">2</output>
+              <button
+                class="stepper-button js-guests-button"
+                type="button"
+                data-step="1"
+                aria-label="More guests"
+              >
+                <svg aria-hidden="true">
+                  <use href="./img/icons.svg#icon-plus"></use>
+                </svg>
+              </button>
+            </span>
+          </div>
+          <p class="rent-hint js-trip-hint"></p>
+        </div>
+
+        <div class="rent-field js-field">
+          <input
+            class="rent-input js-rent-input"
+            id="rent-name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            placeholder=" "
+            required
+          />
+          <label class="rent-label" for="rent-name">Full name</label>
+          <p
+            class="rent-error js-field-error"
+            id="rent-name-error"
+            aria-live="polite"
+          ></p>
+        </div>
+        <div class="rent-row">
+          <div class="rent-field js-field">
+            <input
+              class="rent-input js-rent-input"
+              id="rent-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder=" "
+              required
+            />
+            <label class="rent-label" for="rent-email">Email</label>
+            <p
+              class="rent-error js-field-error"
+              id="rent-email-error"
+              aria-live="polite"
+            ></p>
+          </div>
+          <div class="rent-field js-field">
+            <input
+              class="rent-input js-rent-input"
+              id="rent-phone"
+              name="phone"
+              type="tel"
+              autocomplete="tel"
+              placeholder=" "
+            />
+            <label class="rent-label" for="rent-phone">Phone (optional)</label>
+            <p
+              class="rent-error js-field-error"
+              id="rent-phone-error"
+              aria-live="polite"
+            ></p>
+          </div>
+        </div>
+        <div class="rent-field">
+          <textarea
+            class="rent-input rent-textarea"
+            id="rent-comment"
+            name="comment"
+            rows="3"
+            placeholder=" "
+          ></textarea>
+          <label class="rent-label" for="rent-comment"
+            >Comment (optional)</label
+          >
+        </div>
+
+        <div class="rent-actions">
+          <button class="button rent-button js-rent-submit" type="submit">
+            Send request
+          </button>
+          <p class="rent-note">
+            This is a request, not a booking. No payment is taken here.
+          </p>
+        </div>
+        <p class="rent-fail js-rent-fail" role="alert" hidden>
+          Your request wasn’t sent. Check your connection and press “Send
+          request” again. Everything you typed is still here.
+        </p>
+      </form>
+
+      <div class="rent-success js-rent-success" role="status" tabindex="-1">
+        <h3 class="rent-success-title">
+          Thank you, <span class="js-rent-success-name">sailor</span>.
+        </h3>
+        <p class="rent-success-text js-rent-success-text">
+          Your request is with our charter team. We’ll be in touch shortly to
+          plan your trip.
+        </p>
+        <button class="rent-success-button js-rent-reset" type="button">
+          Send another request
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

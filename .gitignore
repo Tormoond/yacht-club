@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.local
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Design sources and archives: kept on this computer, not part of the site
+/_backup-*/
+/photo/
+/MengTO Skills/
+/home.html

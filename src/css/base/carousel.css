@@ -1,0 +1,104 @@
+/* A swipeable row on phones and tablets, a grid of three on desktop.
+   Embla takes over when the script runs; without it the row scrolls natively. */
+.carousel {
+  margin-top: 40px;
+  margin-inline: calc(var(--gutter) * -1);
+  padding-inline: var(--gutter);
+  overflow-x: auto;
+  scroll-padding-inline: var(--gutter);
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel.is-active {
+  overflow: hidden;
+  scroll-snap-type: none;
+}
+
+.carousel-list {
+  display: flex;
+  gap: 12px;
+  touch-action: pan-y pinch-zoom;
+}
+
+.carousel-list > * {
+  flex: 0 0 min(84vw, 340px);
+  scroll-snap-align: start;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.carousel-dots {
+  display: flex;
+  margin-left: -8px;
+}
+
+.carousel-dot {
+  width: 32px;
+  height: 44px;
+}
+
+.carousel-dot::before {
+  content: '';
+  display: block;
+  width: 16px;
+  height: 4px;
+  margin: auto;
+  border-radius: 2px;
+  background-color: var(--main-35);
+  transition: background-color 0.3s;
+}
+
+.carousel-dot.is-active::before {
+  background-color: var(--main);
+}
+
+.carousel-arrows {
+  display: flex;
+  gap: 8px;
+}
+
+.carousel-arrow {
+  border: 1px solid var(--main-35);
+}
+
+.carousel-arrow.is-disabled {
+  opacity: 0.35;
+}
+
+@media (min-width: 768px) {
+  .carousel {
+    margin-top: 64px;
+  }
+
+  .carousel-list {
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .carousel {
+    margin-inline: 0;
+    padding-inline: 0;
+    overflow: visible;
+  }
+
+  .carousel-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+
+  .carousel-controls {
+    display: none;
+  }
+}

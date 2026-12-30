@@ -1,0 +1,117 @@
+<section
+  class="section activities-section"
+  id="activities"
+  aria-labelledby="activities-title"
+>
+  <div class="container container-wide activities-container">
+    <div class="activities-panel motion-hidden js-activities">
+      <h2 class="visually-hidden" id="activities-title">
+        Things to do on board
+      </h2>
+      <ul class="activities-list">
+        <li class="activities-item js-activity">
+          <span class="activities-number js-activity-number" aria-hidden="true"
+            >01</span
+          >
+          <span
+            class="activities-line js-activity-line"
+            aria-hidden="true"
+          ></span>
+          <h3 class="activities-name js-activity-text">
+            Swimming and water sports
+          </h3>
+          <p class="activities-text js-activity-text">
+            Try your hand at water skiing.
+          </p>
+        </li>
+        <li class="activities-item js-activity">
+          <span class="activities-number js-activity-number" aria-hidden="true"
+            >02</span
+          >
+          <span
+            class="activities-line js-activity-line"
+            aria-hidden="true"
+          ></span>
+          <h3 class="activities-name js-activity-text">Fishing</h3>
+          <p class="activities-text js-activity-text">
+            Try to catch your own dinner.
+          </p>
+        </li>
+        <li class="activities-item js-activity">
+          <span class="activities-number js-activity-number" aria-hidden="true"
+            >03</span
+          >
+          <span
+            class="activities-line js-activity-line"
+            aria-hidden="true"
+          ></span>
+          <h3 class="activities-name js-activity-text">Sightseeing tours</h3>
+          <p class="activities-text js-activity-text">
+            Take a shore or island tour, enjoy the views and sunsets from the
+            water.
+          </p>
+        </li>
+        <li class="activities-item js-activity">
+          <span class="activities-number js-activity-number" aria-hidden="true"
+            >04</span
+          >
+          <span
+            class="activities-line js-activity-line"
+            aria-hidden="true"
+          ></span>
+          <h3 class="activities-name js-activity-text">Rest and relaxation</h3>
+          <p class="activities-text js-activity-text">
+            Read a book or listen to music while enjoying the outdoor
+            atmosphere.
+          </p>
+        </li>
+      </ul>
+    </div>
+    <div class="activities-photo js-image-reveal">
+      <picture>
+        <source
+          media="(min-width: 1280px)"
+          type="image/webp"
+          srcset="
+            ./img/activities/desktop/activities-desktop-deck@1x.webp 1x,
+            ./img/activities/desktop/activities-desktop-deck@2x.webp 2x
+          "
+        />
+        <source
+          media="(min-width: 768px)"
+          type="image/webp"
+          srcset="
+            ./img/activities/tablet/activities-tablet-deck@1x.webp 1x,
+            ./img/activities/tablet/activities-tablet-deck@2x.webp 2x
+          "
+        />
+        <source
+          type="image/webp"
+          srcset="
+            ./img/activities/mobile/activities-mobile-deck@1x.webp 1x,
+            ./img/activities/mobile/activities-mobile-deck@2x.webp 2x
+          "
+        />
+        <img
+          src="./img/activities/desktop/activities-desktop-deck@1x.jpg"
+          class="activities-image"
+          alt="Shaded aft deck with a long dining table, lounge seating and warm strip lighting"
+          width="640"
+          height="501"
+          loading="lazy"
+        />
+      </picture>
+      <a
+        class="photo-link js-gallery-link"
+        href="./gallery/deck.jpg"
+        target="_blank"
+        data-pswp-width="1400"
+        data-pswp-height="1096"
+        data-caption="Aft deck, set for dinner"
+        ><svg aria-hidden="true">
+          <use href="./img/icons.svg#icon-expand"></use></svg
+        >View photo</a
+      >
+    </div>
+  </div>
+</section>

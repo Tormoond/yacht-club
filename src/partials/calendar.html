@@ -1,0 +1,78 @@
+<dialog
+  class="calendar js-calendar"
+  aria-labelledby="calendar-title"
+  data-lenis-prevent
+>
+  <div class="calendar-content">
+    <div class="calendar-top">
+      <h2 class="calendar-title" id="calendar-title">
+        When do you want to sail?
+      </h2>
+      <button
+        class="icon-button calendar-close js-calendar-close"
+        type="button"
+        aria-label="Close calendar"
+      >
+        <svg aria-hidden="true">
+          <use href="./img/icons.svg#icon-close"></use>
+        </svg>
+      </button>
+    </div>
+    <calendar-range
+      class="calendar-range js-calendar-range"
+      months="1"
+      locale="en-GB"
+      first-day-of-week="1"
+    >
+      <svg
+        class="calendar-arrow"
+        slot="previous"
+        role="img"
+        aria-label="Previous month"
+      >
+        <use href="./img/icons.svg#icon-prev"></use>
+      </svg>
+      <svg
+        class="calendar-arrow"
+        slot="next"
+        role="img"
+        aria-label="Next month"
+      >
+        <use href="./img/icons.svg#icon-next"></use>
+      </svg>
+      <div class="calendar-months">
+        <calendar-month class="calendar-month"
+          ><calendar-heading
+            slot="heading"
+            month="long"
+            year="numeric"
+            aria-hidden="true"
+          ></calendar-heading
+        ></calendar-month>
+        <calendar-month class="calendar-month calendar-month-second" offset="1"
+          ><calendar-heading
+            slot="heading"
+            month="long"
+            year="numeric"
+            aria-hidden="true"
+          ></calendar-heading
+        ></calendar-month>
+      </div>
+    </calendar-range>
+    <div class="calendar-bottom">
+      <p class="calendar-summary js-calendar-summary" aria-live="polite">
+        Pick the day you board
+      </p>
+      <button class="calendar-clear js-calendar-clear" type="button">
+        Clear
+      </button>
+      <button
+        class="button button-small calendar-save js-calendar-save"
+        type="button"
+      >
+        Save dates
+      </button>
+    </div>
+  </div>
+</dialog>
+<p class="visually-hidden js-announcer" aria-live="polite"></p>

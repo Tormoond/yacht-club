@@ -1,0 +1,17 @@
+.pswp {
+  --pswp-bg: var(--cards-text);
+  --pswp-placeholder-bg: var(--photo-background);
+}
+
+.photo-viewer-caption {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  max-width: calc(100% - 32px);
+  padding: 9px 16px;
+  border-radius: 10px;
+  background-color: var(--cards-text-70);
+  color: var(--main);
+  font-size: 15px;
+  transform: translateX(-50%);
+}

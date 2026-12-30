@@ -1,0 +1,70 @@
+.mobile-dock {
+  position: fixed;
+  inset: auto 10px calc(10px + env(safe-area-inset-bottom));
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 8px 8px 18px;
+  border-radius: 16px;
+  background-color: var(--cards-color);
+  color: var(--cards-text);
+  box-shadow: var(--shadow-bar);
+  visibility: hidden;
+  transform: translateY(calc(100% + 24px));
+  transition:
+    transform 0.5s var(--ease-out),
+    visibility 0s linear 0.5s;
+}
+
+.mobile-dock.is-open {
+  visibility: visible;
+  transform: none;
+  transition:
+    transform 0.5s var(--ease-out),
+    visibility 0s;
+}
+
+.mobile-dock-text {
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.mobile-dock-name,
+.mobile-dock-details {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mobile-dock-name {
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.mobile-dock-details {
+  color: var(--cards-text-60);
+  font-size: 13px;
+}
+
+.mobile-dock-button {
+  flex: none;
+  min-height: 48px;
+}
+
+.mobile-dock-button::before {
+  background-color: var(--background);
+}
+
+.mobile-dock-button:hover {
+  color: var(--main);
+}
+
+@media (min-width: 768px) {
+  .mobile-dock {
+    display: none;
+  }
+}

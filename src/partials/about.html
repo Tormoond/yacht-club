@@ -1,0 +1,68 @@
+<section class="section about-section" id="about" aria-labelledby="about-title">
+  <div class="container container-wide">
+    <div class="about-panel">
+      <h2 class="about-title motion-hidden js-split-text" id="about-title">
+        YachtJet fleet is here to take you on the ultimate adventure
+      </h2>
+      <div class="about-content motion-hidden-children js-reveal-group">
+        <p class="about-lead">
+          From spacious decks to state-of-the-art technology, our yachts are
+          designed to provide the perfect blend of luxury and functionality.
+        </p>
+        <p class="about-text">
+          Take a look at our selection below and choose the yacht that matches
+          your needs and preferences. No matter which yacht you choose, our
+          experienced crew will ensure that your journey is smooth and
+          enjoyable. Book now and get ready for an unforgettable adventure on
+          the high seas.
+        </p>
+      </div>
+    </div>
+    <div class="about-photo js-about-photo">
+      <picture>
+        <source
+          media="(min-width: 1280px)"
+          type="image/webp"
+          srcset="
+            ./img/about/desktop/about-desktop-yacht@1x.webp 1x,
+            ./img/about/desktop/about-desktop-yacht@2x.webp 2x
+          "
+        />
+        <source
+          media="(min-width: 768px)"
+          type="image/webp"
+          srcset="
+            ./img/about/tablet/about-tablet-yacht@1x.webp 1x,
+            ./img/about/tablet/about-tablet-yacht@2x.webp 2x
+          "
+        />
+        <source
+          type="image/webp"
+          srcset="
+            ./img/about/mobile/about-mobile-yacht@1x.webp 1x,
+            ./img/about/mobile/about-mobile-yacht@2x.webp 2x
+          "
+        />
+        <img
+          src="./img/about/desktop/about-desktop-yacht@1x.jpg"
+          class="about-image js-about-image"
+          alt="Side view of a sleek black superyacht at dusk, its hull lights reflecting on the water"
+          width="2040"
+          height="720"
+          loading="lazy"
+        />
+      </picture>
+      <a
+        class="photo-link js-gallery-link"
+        href="./gallery/night-yacht.jpg"
+        target="_blank"
+        data-pswp-width="3000"
+        data-pswp-height="1059"
+        data-caption="At anchor after dusk"
+        ><svg aria-hidden="true">
+          <use href="./img/icons.svg#icon-expand"></use></svg
+        >View photo</a
+      >
+    </div>
+  </div>
+</section>

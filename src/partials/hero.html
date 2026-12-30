@@ -1,0 +1,113 @@
+<section
+  class="section hero-section js-hero"
+  id="hero"
+  aria-labelledby="hero-title"
+>
+  <div class="hero-media">
+    <picture>
+      <source
+        media="(min-width: 1280px)"
+        type="image/webp"
+        srcset="
+          ./img/hero/desktop/hero-desktop-fjord@1x.webp 1x,
+          ./img/hero/desktop/hero-desktop-fjord@2x.webp 2x
+        "
+      />
+      <source
+        media="(min-width: 768px)"
+        type="image/webp"
+        srcset="
+          ./img/hero/tablet/hero-tablet-fjord@1x.webp 1x,
+          ./img/hero/tablet/hero-tablet-fjord@2x.webp 2x
+        "
+      />
+      <source
+        type="image/webp"
+        srcset="
+          ./img/hero/mobile/hero-mobile-fjord@1x.webp 1x,
+          ./img/hero/mobile/hero-mobile-fjord@2x.webp 2x
+        "
+      />
+      <img
+        src="./img/hero/desktop/hero-desktop-fjord@1x.jpg"
+        class="hero-image js-hero-image"
+        alt="A dark motor yacht with glowing underwater lights, anchored in a still fjord under a starry night sky"
+        width="1600"
+        height="1096"
+        fetchpriority="high"
+      />
+    </picture>
+  </div>
+  <div class="container hero-container js-hero-content">
+    <h1 class="hero-title motion-hidden js-hero-title" id="hero-title">
+      Explore the High Seas with Our Luxury Yacht Rentals
+    </h1>
+    <p class="hero-text motion-hidden js-hero-fade">
+      Experience the freedom and luxury of yachting on the open seas. Choose
+      from our top-of-the-line yachts and embark on an unforgettable journey
+      surrounded by breathtaking views and state-of-the-art amenities.
+    </p>
+
+    <div class="hero-planner motion-hidden js-hero-fade">
+      <form class="hero-planner-bar js-planner" aria-label="Plan your charter">
+        <label class="hero-planner-cell hero-planner-yacht">
+          <span class="hero-planner-label">Yacht</span>
+          <select class="hero-planner-select js-yacht-select">
+            <option value="">Any yacht</option>
+            <option value="arrow">Arrow</option>
+            <option value="benetti">Benetti Oasis 40M</option>
+            <option value="belle-anna">Belle Anna</option>
+          </select>
+          <svg class="hero-planner-chevron" aria-hidden="true">
+            <use href="./img/icons.svg#icon-chevron"></use>
+          </svg>
+        </label>
+        <button
+          class="hero-planner-cell hero-planner-dates js-open-calendar"
+          type="button"
+          aria-haspopup="dialog"
+        >
+          <span class="hero-planner-label">Dates</span>
+          <span class="hero-planner-value js-trip-dates" data-empty="Add dates"
+            >Add dates</span
+          >
+        </button>
+        <div
+          class="hero-planner-cell hero-planner-guests"
+          role="group"
+          aria-label="Guests"
+        >
+          <span class="hero-planner-label" aria-hidden="true">Guests</span>
+          <span class="stepper">
+            <button
+              class="stepper-button js-guests-button"
+              type="button"
+              data-step="-1"
+              aria-label="Fewer guests"
+            >
+              <svg aria-hidden="true">
+                <use href="./img/icons.svg#icon-minus"></use>
+              </svg>
+            </button>
+            <output class="stepper-value js-trip-guests">2</output>
+            <button
+              class="stepper-button js-guests-button"
+              type="button"
+              data-step="1"
+              aria-label="More guests"
+            >
+              <svg aria-hidden="true">
+                <use href="./img/icons.svg#icon-plus"></use>
+              </svg>
+            </button>
+          </span>
+        </div>
+        <button class="button hero-planner-button" type="submit">
+          Request a yacht
+        </button>
+      </form>
+      <p class="hero-planner-hint js-trip-hint"></p>
+    </div>
+    <a class="button hero-no-js" href="#yachts">See the yachts</a>
+  </div>
+</section>

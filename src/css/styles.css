@@ -1,0 +1,33 @@
+/* 0. Styles of npm packages */
+@import url('photoswipe/style.css');
+
+/* 1. Utilities: variables, fonts, helper classes */
+@import url('./utils/variables.css');
+@import url('./utils/visually-hidden.css');
+@import url('./utils/font.css');
+
+/* 2. Reset */
+@import url('./base/reset.css');
+
+/* 3. Shared base styles */
+@import url('./base/common.css');
+@import url('./base/container.css');
+@import url('./base/section.css');
+@import url('./base/carousel.css');
+
+/* 4. Sections, in page order */
+@import url('./header.css');
+@import url('./mobile-menu.css');
+@import url('./hero.css');
+@import url('./about.css');
+@import url('./yachts.css');
+@import url('./activities.css');
+@import url('./rent.css');
+@import url('./reviews.css');
+@import url('./footer.css');
+@import url('./mobile-dock.css');
+@import url('./calendar.css');
+@import url('./photo-viewer.css');
+
+/* 5. Animation states and reduced motion */
+@import url('./utils/motion.css');

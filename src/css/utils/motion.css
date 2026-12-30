@@ -1,0 +1,40 @@
+/* Hidden until the script animates them in. `has-motion` is set in index.html. */
+.has-motion .motion-hidden,
+.has-motion .motion-hidden-children > * {
+  visibility: hidden;
+}
+
+/* If the script never starts, the content still appears */
+.has-motion:not(.is-motion-ready) .motion-hidden,
+.has-motion:not(.is-motion-ready) .motion-hidden-children > * {
+  animation: motion-failsafe 0s linear 5s forwards;
+}
+
+@keyframes motion-failsafe {
+  to {
+    visibility: visible;
+  }
+}
+
+/* Word-by-word titles, see js/split-words.js */
+.word-mask {
+  display: inline-block;
+  margin-bottom: -0.12em;
+  padding-bottom: 0.12em;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.word {
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
